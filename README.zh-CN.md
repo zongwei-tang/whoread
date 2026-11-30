@@ -36,7 +36,13 @@ macOS 会在 app 打开桌面、文稿、下载文件夹之前询问你，但读
 
 ## 开始使用
 
-**安装包（推荐）：** 在 GitHub 的 Actions 页面打开最新一次成功的 CI 运行，下载附件 `WhoRead-pkg`，解压后双击 `WhoRead-<版本>-arm64.pkg`，按提示安装。装完后安装器会打开「系统设置」的「完全磁盘访问权限」，按最后一页的说明给 `/usr/local/libexec/whoreadd` 打开开关即可（路径已经复制好）。签名版以后更新时，权限会保留，不用重新打开。卸载：`sudo /usr/local/libexec/whoread-uninstall`（加 `--purge` 连记录一起删）。
+**安装包（推荐）：** 在 GitHub 的 Actions 页面打开最新一次成功的 CI 运行，下载附件 `WhoRead-pkg` 并解压。安装包目前没有签名，双击时 macOS 不会直接打开，所以请在「终端」里安装（把 .pkg 文件拖进终端窗口即可填入路径）：
+
+```bash
+sudo installer -pkg ~/路径/WhoRead-<版本>-arm64.pkg -target /
+```
+
+也可以双击它，关掉提示，再到「系统设置 → 隐私与安全性」点「仍要打开」。装完后到「系统设置 → 隐私与安全性 → 完全磁盘访问权限」，点 +，按 Cmd-Shift-G 粘贴 `/usr/local/libexec/whoreadd`，然后打开它的开关。更新时用同样的方法装新的安装包，再在完全磁盘访问权限里选中旧的 `whoreadd` 点 - 删掉，重新添加一次。卸载：`sudo /usr/local/libexec/whoread-uninstall`（加 `--purge` 连记录一起删）。
 
 **从源码安装：**
 

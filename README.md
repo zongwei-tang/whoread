@@ -62,11 +62,20 @@ starts.
 ## Getting started
 
 **Installer package (recommended):** open the latest successful CI run on the repository's Actions
-page, download its `WhoRead-pkg` artifact, unzip it and double-click `WhoRead-<version>-arm64.pkg`.
-When it is done, Installer opens Full Disk Access in System Settings: switch it on for
-`/usr/local/libexec/whoreadd` as its last page says (the path is copied for you). A signed package keeps
-that permission across updates. To remove it: `sudo /usr/local/libexec/whoread-uninstall` (`--purge`
-also deletes the history).
+page, download its `WhoRead-pkg` artifact and unzip it. The package is not signed yet, so macOS will not
+open it with a double-click; install it from Terminal instead (drag the .pkg onto the Terminal window to
+type its path):
+
+```bash
+sudo installer -pkg ~/path/to/WhoRead-<version>-arm64.pkg -target /
+```
+
+Alternatively, double-click it, close the warning, then click **Open Anyway** in System Settings →
+Privacy & Security. When it is done, switch on Full Disk Access for `/usr/local/libexec/whoreadd` in
+System Settings → Privacy & Security → Full Disk Access (click +, press Cmd-Shift-G and paste the path).
+To update, install the new package the same way, then in Full Disk Access remove the old `whoreadd`
+entry (select it, click -) and add it again. To remove WhoRead: `sudo /usr/local/libexec/whoread-uninstall`
+(`--purge` also deletes the history).
 
 **From source:**
 

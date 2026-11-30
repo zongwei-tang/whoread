@@ -10,17 +10,22 @@ Until Apple grants the entitlement, the release is `WhoRead.pkg` (`scripts/relea
 daemon with eslogger, the menu bar app and the CLI, installed the way `scripts/install.sh` installs them,
 plus the uninstaller `/usr/local/libexec/whoread-uninstall`. The `package` job of CI builds it on every
 push, installs it with `installer`, runs the install acceptance on it, removes it, and keeps it as the
-run's artifact `WhoRead-pkg`. Without secrets it is ad hoc (Gatekeeper refuses it once downloaded); with
-these repository secrets (Settings → Secrets and variables → Actions) it is Developer ID–signed and
-notarized:
+run's artifact `WhoRead-pkg`. Without secrets it is ad hoc: Gatekeeper refuses a double-click once it is
+downloaded, but `sudo installer -pkg … -target /` installs it (CI installs a copy carrying a browser's
+quarantine flag that way, and the report shows what Gatekeeper says about it). With these repository
+secrets (Settings → Secrets and variables → Actions) it is Developer ID–signed on every run, and
+notarized only by a manual run (Actions → CI → Run workflow) with "notarize" ticked:
 
-| Secret | What |
-| --- | --- |
-| `WHOREAD_DEVID_P12_BASE64` | `base64 -i devid.p12`: one .p12 holding the **Developer ID Application** and **Developer ID Installer** certificates with their private keys (Keychain Access → My Certificates → select both → Export) |
-| `WHOREAD_DEVID_P12_PASSWORD` | the password chosen at that export |
-| `WHOREAD_NOTARY_KEY_P8` | the text of an App Store Connect API key (.p8; Users and Access → Integrations → Team Keys, role Developer) |
-| `WHOREAD_NOTARY_KEY_ID` | that key's Key ID |
-| `WHOREAD_NOTARY_ISSUER` | the Issuer ID shown above the keys |
+`WHOREAD_DEVID_APP_P12_BASE64` and `WHOREAD_DEVID_INSTALLER_P12_BASE64` (one .p12 per certificate,
+with its key), `WHOREAD_DEVID_P12_PASSWORD`, `WHOREAD_NOTARY_KEY_P8`, `WHOREAD_NOTARY_KEY_ID`,
+`WHOREAD_NOTARY_ISSUER`.
+
+Submit sparingly: each notarization is a review of the package by Apple. Apple can keep a team's first
+notarizations "In Progress" for hours. CI waits 20 minutes; if Apple has not
+finished by then, the run keeps the signed package with `notarization-pending.txt` (the submission id) in the
+artifact and says so in the package report. Once Apple accepts that submission the same file is notarized
+(Gatekeeper finds the ticket online; `xcrun stapler staple WhoRead-*.pkg` attaches it for offline use), and
+each run lists the team's earlier submissions with their status.
 
 Signed with a Developer ID, whoreadd keeps its designated requirement across versions, so its Full Disk
 Access survives updates (`install-dev-daemon.sh` keeps a team signature without entitlements).
