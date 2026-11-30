@@ -1,0 +1,379 @@
+# WhoRead CI report
+commit: bf4a2806442339e5af983fc5a23bbcae0750dd85
+runner: macOS 26.7.2 (25G332), arm64
+xcode: Xcode 26.6 Build version 17F113 
+swift: swift-driver version: 1.148.6 Apple Swift version 6.3.3 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)
+
+## swift-build: PASS (82 s)
+/Users/runner/work/whoread/whoread/Tests/WhoReadCoreTests/IdentityTests.swift:160:77: warning: reference to captured var 'claude' in concurrently-executing code; this is an error in the Swift 6 language mode [#SendableClosureCaptures]
+/Users/runner/work/whoread/whoread/Tests/WhoReadCoreTests/IdentityTests.swift:160:129: warning: reference to captured var 'claude' in concurrently-executing code; this is an error in the Swift 6 language mode [#SendableClosureCaptures]
+
+## swift-test: PASS (488 s)
+Test Suite 'All tests' started at 2026-11-30 14:53:40.481.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 7.826 (7.828) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.848 (0.850) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.067 (0.067) seconds
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.220 (0.222) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.140 (0.141) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.039 (0.040) seconds
+	 Executed 13 tests, with 0 failures (0 unexpected) in 0.956 (0.959) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.355 (0.357) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 2.655 (2.657) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.110 (0.110) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.086 (0.087) seconds
+	 Executed 15 tests, with 0 failures (0 unexpected) in 25.819 (25.823) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.098 (0.099) seconds
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.064 (0.065) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.071 (0.072) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.009 (0.009) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.009 (0.010) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.130 (0.130) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.179 (0.181) seconds
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.646 (0.649) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.566 (0.569) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 5.937 (5.940) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.165 (0.165) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 2.207 (2.208) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.485 (0.487) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.265 (0.267) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.049 (0.049) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.485 (0.486) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.190 (0.191) seconds
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.005 (0.006) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.007 (0.009) seconds
+	 Executed 15 tests, with 0 failures (0 unexpected) in 24.741 (24.754) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.075 (0.076) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.247 (0.248) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.683 (0.683) seconds
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.355 (0.357) seconds
+	 Executed 14 tests, with 0 failures (0 unexpected) in 32.821 (32.828) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.015 (0.017) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 6.498 (6.502) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.005 (0.007) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 28.552 (28.557) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.157 (0.158) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.044 (0.044) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 1.083 (1.084) seconds
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.465 (0.467) seconds
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.357 (0.359) seconds
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.675 (0.679) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.107 (0.109) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 17.868 (17.871) seconds
+	 Executed 13 tests, with 0 failures (0 unexpected) in 1.563 (1.566) seconds
+	 Executed 9 tests, with 0 failures (0 unexpected) in 3.890 (3.892) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.106 (0.106) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.041 (0.041) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 3.209 (3.212) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.026 (0.028) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.005 (0.005) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 10.905 (10.907) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.536 (0.538) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.008 (0.008) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.066 (0.067) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.049 (0.050) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 1.066 (1.067) seconds
+	 Executed 7 tests, with 0 failures (0 unexpected) in 1.050 (1.052) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.988 (0.988) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 4.346 (4.348) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.044 (0.045) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.396 (0.397) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.017 (0.019) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.040 (0.040) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.145 (0.146) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.045 (0.045) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.025 (0.026) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.034 (0.034) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.039 (0.039) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.008 (0.010) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 5.124 (5.126) seconds
+	 Executed 15 tests, with 0 failures (0 unexpected) in 6.621 (6.626) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 3.574 (3.577) seconds
+	 Executed 21 tests, with 0 failures (0 unexpected) in 38.999 (39.004) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.004 (0.004) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.008 (0.008) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.266 (0.267) seconds
+	 Executed 18 tests, with 0 failures (0 unexpected) in 16.151 (16.158) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.150 (0.151) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.388 (0.389) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 1.234 (1.236) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.139 (0.140) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.114 (0.115) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.436 (0.437) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.012 (0.015) seconds
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.056 (0.057) seconds
+	 Executed 9 tests, with 0 failures (0 unexpected) in 1.121 (1.125) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.066 (0.068) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.260 (0.261) seconds
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.697 (0.699) seconds
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.006 (0.010) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.081 (0.081) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.037 (0.037) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.050 (0.051) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.077 (0.078) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.033 (0.033) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.017 (0.018) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.141 (0.142) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.608 (0.610) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.553 (0.554) seconds
+	 Executed 10 tests, with 0 failures (0 unexpected) in 6.757 (6.762) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.042 (0.043) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.250 (0.252) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.218 (0.220) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.013 (0.014) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.444 (0.445) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.218 (0.219) seconds
+	 Executed 9 tests, with 0 failures (0 unexpected) in 8.914 (8.916) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.869 (0.870) seconds
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.435 (0.437) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 3.737 (3.738) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.342 (0.343) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.760 (0.762) seconds
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.185 (0.188) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.122 (0.122) seconds
+	 Executed 29 tests, with 0 failures (0 unexpected) in 53.888 (53.895) seconds
+/Users/runner/work/whoread/whoread/Tests/WhoReadEngineTests/R2ScriptsTests.swift:196: -[WhoReadEngineTests.R2ScriptsTests testDevUninstallKeepsTheReleaseCLILink] : Test skipped - runs the uninstall scripts against stubs; only where none of their paths exist
+Test Case '-[WhoReadEngineTests.R2ScriptsTests testDevUninstallKeepsTheReleaseCLILink]' skipped (0.004 seconds).
+/Users/runner/work/whoread/whoread/Tests/WhoReadEngineTests/R2ScriptsTests.swift:196: -[WhoReadEngineTests.R2ScriptsTests testDevUninstallPurgeRemovesNothingWhileTheExtensionIsActive] : Test skipped - runs the uninstall scripts against stubs; only where none of their paths exist
+Test Case '-[WhoReadEngineTests.R2ScriptsTests testDevUninstallPurgeRemovesNothingWhileTheExtensionIsActive]' skipped (0.000 seconds).
+/Users/runner/work/whoread/whoread/Tests/WhoReadEngineTests/R2ScriptsTests.swift:196: -[WhoReadEngineTests.R2ScriptsTests testUninstallProceedsWhenNoExtensionIsActive] : Test skipped - runs the uninstall scripts against stubs; only where none of their paths exist
+Test Case '-[WhoReadEngineTests.R2ScriptsTests testUninstallProceedsWhenNoExtensionIsActive]' skipped (0.001 seconds).
+/Users/runner/work/whoread/whoread/Tests/WhoReadEngineTests/R2ScriptsTests.swift:196: -[WhoReadEngineTests.R2ScriptsTests testUninstallStopsWhenAnExtensionIsActiveAndTheAppIsMissing] : Test skipped - runs the uninstall scripts against stubs; only where none of their paths exist
+Test Case '-[WhoReadEngineTests.R2ScriptsTests testUninstallStopsWhenAnExtensionIsActiveAndTheAppIsMissing]' skipped (0.000 seconds).
+	 Executed 11 tests, with 4 tests skipped and 0 failures (0 unexpected) in 4.860 (4.862) seconds
+	 Executed 6 tests, with 0 failures (0 unexpected) in 10.953 (10.955) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.682 (0.684) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 1.408 (1.409) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.143 (0.143) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.161 (0.161) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.130 (0.130) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.028 (0.029) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.635 (0.636) seconds
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.332 (0.333) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.158 (0.159) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+
+## e2e-dev-socket: PASS (13 s)
+== status
+== events --agents-only
+== alerts
+== apps
+== files
+== agents
+== export csv (first 3 lines)
+== rules
+== enforcement on (replay/eslogger cannot enforce)
+== kill switch
+== settings set language (zh means zh-Hans; an unknown value is refused, not 'system')
+== status: no learning period, enforcement never switched off automatically
+== asks (ask mode; eslogger cannot hold an access, so nothing is waiting)
+== settings set trust-apple on|off (round trip)
+== catalog add-path refuses a home or a folder above one (or the whole disk), however spelled
+== export pages past undecodable rows
+== no daemon vs. a refusal the daemon answered
+== daemon log
+
+## brew-tools: PASS (12 s)
+
+## xcodegen: PASS (0 s)
+Created project at /Users/runner/work/whoread/whoread/Xcode/WhoRead.xcodeproj
+
+## xcode-build: PASS (68 s)
+** BUILD SUCCEEDED **
+
+## shellcheck: PASS (4 s)
+
+## bash-syntax: PASS (0 s)
+
+## es-stub: PASS (0 s)
+skipped: the stub mirrors the macOS 27 SDK, this SDK is 26.5
+
+## vm-harness-selftest: PASS (218 s)
+123 passed, 0 failed (files: /private/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/whoread-vm-selftest.BIwtkQ)
+
+## app-bundle: PASS (155 s)
+/Users/runner/work/whoread/whoread/scripts/dev/xcconfig.sh: line 172: printf: write error: Broken pipe
+== 0 failure(s)
+
+## eslogger-events: PASS (0 s)
+access
+authentication
+authorization_judgement
+authorization_petition
+btm_launch_item_add
+btm_launch_item_remove
+chdir
+chroot
+clone
+close
+copyfile
+create
+cs_invalidated
+deleteextattr
+dup
+exchangedata
+exec
+exit
+fcntl
+file_provider_materialize
+file_provider_update
+fork
+fsgetpath
+gatekeeper_user_override
+get_task
+get_task_inspect
+get_task_name
+get_task_read
+getattrlist
+getextattr
+iokit_open
+kextload
+kextunload
+link
+listextattr
+login_login
+login_logout
+lookup
+lw_session_lock
+lw_session_login
+lw_session_logout
+lw_session_unlock
+mmap
+mount
+mprotect
+od_attribute_set
+od_attribute_value_add
+od_attribute_value_remove
+od_create_group
+od_create_user
+od_delete_group
+od_delete_user
+od_disable_user
+od_enable_user
+od_group_add
+od_group_remove
+od_group_set
+od_modify_password
+open
+openssh_login
+openssh_logout
+proc_check
+proc_suspend_resume
+profile_add
+profile_remove
+pty_close
+pty_grant
+readdir
+readlink
+remote_thread_create
+remount
+rename
+screensharing_attach
+screensharing_detach
+searchfs
+setacl
+setattrlist
+setegid
+seteuid
+setextattr
+setflags
+setgid
+setmode
+setowner
+setregid
+setreuid
+settime
+setuid
+signal
+stat
+su
+sudo
+tcc_modify
+trace
+truncate
+uipc_bind
+uipc_connect
+unlink
+unmount
+utimes
+write
+xp_malware_detected
+xp_malware_remediated
+xpc_connect
+
+## install-acceptance: PASS (7 s)
+      /usr/local/bin: owner uid 501, mode 775: giving it to root
+PASS  scripts/install.sh
+      Building WhoRead (a minute or two)...
+      Installing. macOS asks for your password: the background service runs as root.
+      Installed. Logs (root only): /Library/Logs/WhoRead/whoreadd.log
+      App: /Applications/WhoRead.app, CLI: /usr/local/bin/whoread (both pinned: the daemon recognises exactly these builds)
+      Now grant Full Disk Access to /usr/local/libexec/whoreadd, then: sudo launchctl kickstart -k system/com.whoread.daemon
+      Owner team IDs are read from codesign at every daemon start; to see them: sudo whoread catalog resolve-owners
+        daemon: reachable (WhoRead 0.1.0, protocol 4)
+        monitoring: running (source eslogger)
+        app recognised: yes
+      
+      Done. WhoRead records which programs open your sensitive files, and which app or AI agent started them.
+      The menu bar icon shows alerts; allow notifications when macOS asks. In Terminal: whoread status, sudo whoread events --since 1h
+      Programs that were already open when WhoRead started (Terminal, editors, AI agents) are marked "started by an unknown process" until they are reopened, since WhoRead did not see who started them; in Terminal a new tab is enough. This happens again whenever the WhoRead service restarts (an update, a reinstall).
+      Blocking needs a signed release, which is not available yet. To remove WhoRead: scripts/uninstall.sh
+PASS  launchd runs com.whoread.daemon
+PASS  /usr/local/bin/whoread links to the CLI in the app
+PASS  the app is owned by root and writable by no one else
+PASS  the user's CLI reaches the daemon
+      WhoRead 0.1.0 — Monitoring
+        source:       eslogger running
+        enforcement:  inactive (setting off) — disabledByUser, sourceCannotEnforce
+        kill switch:  file absent
+        questions:    none waiting
+        events:       0 stored (+0 days aggregated), 0 since start, last never
+        alerts:       0 unread of 0
+        coverage:     68 monitored prefixes, homes /Users/runner
+        eslogger:     57 lines read, 57 events parsed, 0 malformed, schema ["1": 57], kernel drops 0
+PASS  the user's CLI may not read the recorded history (needs sudo)
+PASS  sudo whoread events
+      daemon: reachable (WhoRead 0.1.0, protocol 4)
+      monitoring: running (source eslogger)
+      app recognised: yes
+PASS  app self-check: reachable and recognised as the WhoRead app
+PASS  a re-signed copy of the CLI is refused
+PASS  eslogger runs under the daemon
+      PASS  cat reads fake private key recorded in 0.28s, chain: bash(963) → hosted-compute-agent(974) → Runner.Listener(986) → Runner.Worker(996) → bash(1150) → bash(1151) → bash(48834) → sudo(49354) → bash(49355) → sudo(49393) → cat(49394) (the ancestry above bash(963) is unknown: it was running before the daemon started)
+      PASS  python3 reads fake credentials recorded in 0.02s, chain: bash(963) → hosted-compute-agent(974) → Runner.Listener(986) → Runner.Worker(996) → bash(1150) → bash(1151) → bash(48834) → sudo(49354) → bash(49355) → sudo(49415) → Python(49416) (the ancestry above bash(963) is unknown: it was running before the daemon started)
+      PASS  node reads fake private key recorded in 0.17s, chain: bash(963) → hosted-compute-agent(974) → Runner.Listener(986) → Runner.Worker(996) → bash(1150) → bash(1151) → bash(48834) → sudo(49354) → bash(49355) → sudo(49427) → node(49428) (the ancestry above bash(963) is unknown: it was running before the daemon started)
+      PASS  cat reads .env in a project root named in NFD recorded in 0.02s, chain: bash(963) → hosted-compute-agent(974) → Runner.Listener(986) → Runner.Worker(996) → bash(1150) → bash(1151) → bash(48834) → sudo(49354) → bash(49355) → sudo(49460) → cat(49461) (the ancestry above bash(963) is unknown: it was running before the daemon started)
+      PASS  python3 writes fake notes through mmap recorded in 0.2s, chain: bash(963) → hosted-compute-agent(974) → Runner.Listener(986) → Runner.Worker(996) → bash(1150) → bash(1151) → bash(48834) → sudo(49354) → bash(49355) → sudo(49480) → Python(49481) (the ancestry above bash(963) is unknown: it was running before the daemon started)
+      PASS  Spotlight read recorded and folded (hidden without --all)
+      PASS  CLI query
+      exported 23 events to /tmp/whoread-m2.nfAk9x/e.json
+      PASS  export JSON
+      exported 23 events to /tmp/whoread-m2.nfAk9x/e.csv
+      PASS  export CSV
+      9 passed, 0 failed
+PASS  acceptance-m2: 9 passed
+PASS  the app's --unregister-login-item exits 0
+PASS  scripts/uninstall.sh --purge
+      removed daemon, app, data and logs
+      /Users/runner/WhoReadTestVault is left: it holds fake test files (not secrets). Remove it when you no longer need it: rm -r ~/WhoReadTestVault
+      WhoRead is removed. You can also remove whoreadd from System Settings > Privacy & Security > Full Disk Access (select it, click -).
+PASS  launchd job removed
+PASS  removed: /Applications/WhoRead.app
+PASS  removed: /usr/local/bin/whoread
+PASS  removed: /usr/local/libexec/whoreadd
+PASS  removed: /Library/Application Support/WhoRead
+PASS  removed: /Library/LaunchDaemons/com.whoread.daemon.plist
+PASS  removed: /Library/Logs/WhoRead
+PASS  removed: /usr/local/libexec/whoread-uninstall
+PASS  removed: the live check's file in the test vault
+PASS  the acceptance scripts' fake files in the test vault are kept
+23 passed, 0 failed, 0 skipped
+
+OVERALL: PASS

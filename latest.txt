@@ -1,5 +1,5 @@
-commit: 16feadd841979d460a8b98dadc58f6003cfc9fed
-run: https://github.com/zongwei-tang/whoread/actions/runs/45616272465
+commit: bf4a2806442339e5af983fc5a23bbcae0750dd85
+run: https://github.com/zongwei-tang/whoread/actions/runs/46443712683
 macos-15: OVERALL: PASS
 macos-latest: OVERALL: PASS
 package-pkg: OVERALL: PASS
