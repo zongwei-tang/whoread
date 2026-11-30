@@ -48,6 +48,17 @@ if [ -n "$PKG" ]; then
   else
     skip "the package is not signed (no signing secrets on this run)"
   fi
+  # Install it the way a user does after downloading it: a copy with the quarantine flag a browser sets
+  # (the README's Terminal route). What Gatekeeper would say about double-clicking it is shown.
+  cp "$PKG" "$T/" && PKG="$T/$(basename "$PKG")"
+  if xattr -w com.apple.quarantine "0083;$(printf %x "$(date +%s)");Safari;" "$PKG" \
+      && xattr -p com.apple.quarantine "$PKG" > /dev/null 2>&1; then
+    ok "the package carries the quarantine flag of a download"
+  else
+    bad "could not set the quarantine flag on the package"
+  fi
+  spctl --assess --type install --verbose=2 "$PKG" > "$T/spctl.txt" 2>&1
+  echo "      Gatekeeper on double-click (exit $?): $(tr '\n' ' ' < "$T/spctl.txt")"
   # shellcheck disable=SC2024
   if sudo installer -pkg "$PKG" -target / > "$T/install.log" 2>&1; then ok "installer -pkg"; else bad "installer -pkg failed"; fi
   tail -25 "$T/install.log" | indent

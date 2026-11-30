@@ -10,6 +10,11 @@ on:
   push:
     branches: [main, dev]
   workflow_dispatch:
+    inputs:
+      notarize:
+        description: "Submit the signed package to Apple for notarization (never done on a push)"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -63,8 +68,9 @@ jobs:
         run: exit 1
 
   # Builds WhoRead.pkg (scripts/release/make-pkg.sh), installs it with installer(8), checks it and
-  # removes it. With the repository secrets below it is signed with a Developer ID and notarized
-  # (docs/DISTRIBUTION.md, "WhoRead.pkg"); without them it is built ad hoc and tested the same way.
+  # removes it. With the repository secrets below it is signed with a Developer ID, and notarized only by a
+  # manual run with "notarize" ticked (docs/DISTRIBUTION.md, "WhoRead.pkg"); without them it is built ad
+  # hoc and tested the same way.
   # The package is kept as the run's artifact "WhoRead-pkg".
   package:
     if: ${{ !github.event.repository.private }}
@@ -86,6 +92,8 @@ jobs:
           NOTARY_P8: ${{ secrets.WHOREAD_NOTARY_KEY_P8 }}
           NOTARY_KEY_ID: ${{ secrets.WHOREAD_NOTARY_KEY_ID }}
           NOTARY_ISSUER: ${{ secrets.WHOREAD_NOTARY_ISSUER }}
+          # Only a manual run with "notarize" ticked submits to Apple; a push never does.
+          NOTARIZE: ${{ github.event_name == 'workflow_dispatch' && inputs.notarize && '1' || '' }}
         run: |
           set -euo pipefail
           # Repository secrets, one .p12 per certificate (docs/DISTRIBUTION.md).
@@ -116,7 +124,9 @@ jobs:
             echo "WHOREAD_SIGN_PKG=$inst"
             echo "WHOREAD_KEYCHAIN=$KC"
           } >> "$GITHUB_ENV"
-          if [ -n "$NOTARY_P8" ] && [ -n "$NOTARY_KEY_ID" ] && [ -n "$NOTARY_ISSUER" ]; then
+          if [ -z "$NOTARIZE" ]; then
+            echo "not submitted for notarization: only a manual run with \"notarize\" ticked does that"
+          elif [ -n "$NOTARY_P8" ] && [ -n "$NOTARY_KEY_ID" ] && [ -n "$NOTARY_ISSUER" ]; then
             printf '%s\n' "$NOTARY_P8" > "$RUNNER_TEMP/notary.p8"
             chmod 600 "$RUNNER_TEMP/notary.p8"
             {
